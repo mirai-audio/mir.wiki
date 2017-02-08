@@ -12,6 +12,7 @@
 1. [CSS](#css)
   * [Comments](#comments)
   * [Format](#format)
+  * [Naming](#css-naming)
   * [Practical example](#css-practical-example)
 1. [JavaScript](#javascript)
   * [Whitespace](#js-whitespace)
@@ -335,6 +336,11 @@ multiple lines in an effort to improve readability and produce more useful diffs
     2px 2px 1px 1px #ccc inset;
 }
 ```
+
+### <a name="css-naming">Naming</a>
+
+For the names of classes and utilities, see [CSS Naming
+Conventions](https://github.com/mirai-audio/mir/wiki/CSS-Naming-Conventions)
 
 ### CSS practical example
 
