@@ -1,8 +1,6 @@
 Mir uses [SUIT CSS](https://github.com/suitcss/suit/blob/master/doc/naming-conventions.md)
 naming conventions, with a few additions to address SCSS.
 
-# SUIT CSS naming conventions
-
 SUIT CSS relies on _structured class names_ and _meaningful hyphens_ (i.e., not
 using hyphens merely to separate words). This helps to work around the current
 limits of applying CSS to the DOM (i.e., the lack of style encapsulation), and
