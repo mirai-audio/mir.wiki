@@ -31,7 +31,7 @@ created in step 1 as a prefix for the branch name:
 $ git checkout -b 12-my-branch -t origin/master
 ```
 
-Begin hacking, and make sure to follow our Style Guide.
+Begin hacking, and make sure to follow our [STYLEGUIDE](https://github.com/mirai-audio/mir/wiki/STYLEGUIDE).
 
 ### Step 3: Commit
 
