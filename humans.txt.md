@@ -27,12 +27,12 @@
 
 # FOUNDER / STRATEGY
 
-  友坂亜希 (Tomosaka Aki) @miraiaudio
+  友坂未来 (Tomosaka Mirai) @miraiaudio
 
 
 # TECHNOLOGY / UX / DESIGN
 
-  0xADADA                @0xADADA
+  0xADADA                  @0xADADA
 
 
 # COLOPHON
