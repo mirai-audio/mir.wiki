@@ -1,9 +1,6 @@
 ```text
 # humanstxt.org/
 # The humans responsible & technology colophon
-```
-
-```text
 
       ___                       ___           ___                 
      /\  \                     /\  \         /\  \                
@@ -27,9 +24,7 @@
    \:\  \        \:\/:/  /     \:\/:/  /       \::/  /   \:\/:/  /  
     \:\__\        \::/  /       \::/  /        /:/  /     \::/  /   
      \/__/         \/__/         \/__/         \/__/       \/__/    
-```
 
-```text
 # FOUNDER / STRATEGY
 
   友坂亜希 (Tomosaka Aki) @miraiaudio
