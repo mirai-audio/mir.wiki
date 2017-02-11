@@ -42,6 +42,7 @@
     CSS3
   Typography:
     Source Serif Pro
+    Yu Kantei
   Tools:
     nvim
     http://www.network-science.de/ascii/
