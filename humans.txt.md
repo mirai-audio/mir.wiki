@@ -42,7 +42,7 @@
     CSS3
   Typography:
     Source Serif Pro
-    Yu Kantei
+    Jiyu Kobo Yu Kantei https://catalog.monotype.com/foundry/jiyu-kobo
   Tools:
     nvim
     http://www.network-science.de/ascii/
