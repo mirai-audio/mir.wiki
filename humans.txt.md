@@ -41,7 +41,7 @@
     HTML5
     CSS3
   Typography:
-    Source Serif Pro
+    Source Serif Pro       https://typekit.com/fonts/source-serif
     Jiyu Kobo Yu Kantei    http://www.jiyu-kobo.co.jp/library/ykntu/
   Tools:
     nvim
