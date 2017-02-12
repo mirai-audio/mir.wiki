@@ -74,14 +74,17 @@ The header line should be meaningful; it is what other people see when they
 run `git shortlog` or `git log --oneline`.
 
 
-If your branch fixes an open issue, you can add a reference to it at the end
-of the log. Use the [GitHub issue closing
-keywords](https://help.github.com/articles/closing-issues-via-commit-messages/)
-like `Fixes:` or `Closes` and include the full issue URL. For other references
-use `Refs:`. For example:
+If your branch fixes an open issue, you **must** add a reference to it at the end
+of the log. Add `Fixes:` with a reference to the `<user>/<repo>#<issue>` to close 
+the issue. Read more from [the cross-repo issue-closing
+documentation](https://github.com/blog/1439-closing-issues-across-repositories) For
+other references use `Refs:`. For example:
 
 ```txt
-Fixes: https://github.com/nodejs/node/issues/1337
+Fixed a typo in the documentation
+
+Fixes: nodejs/node#1337
+
 Refs: http://eslint.org/docs/rules/space-in-parens.html
 Refs: https://github.com/nodejs/node/pull/3615
 ```
