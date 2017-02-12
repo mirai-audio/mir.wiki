@@ -42,7 +42,8 @@
     CSS3
   Typography:
     Source Serif Pro       https://typekit.com/fonts/source-serif
-    Jiyu Kobo Yu Kantei    http://www.jiyu-kobo.co.jp/library/ykntu/
+    Jiyu Kobo 游勘亭流 (ゆうかんていりゅう) Yu Kanteiryu    
+                           http://www.jiyu-kobo.co.jp/library/ykntu/
                            https://www.linotype.com/1176904/yu-kantei-family.html
   Tools:
     nvim
