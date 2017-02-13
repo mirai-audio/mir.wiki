@@ -4,6 +4,15 @@ An audio player app to unite all the disparate music streaming services into a c
 
 One must already exist, but it appears the ones that have have been shuttered.
 
+## Table of Contents
+
+* [CODE_OF_CONDUCT](/mirai-audio/mir/wiki/CODE_OF_CONDUCT)
+* [CONTRIBUTING](/mirai-audio/mir/wiki/CONTRIBUTING)
+* [CSS Naming Conventions](/mirai-audio/mir/wiki/CSS-Naming-Conventions)
+* [humans.txt](/mirai-audio/mir/wiki/humans.txt)
+* [STYLEGUIDE](/mirai-audio/mir/wiki/STYLEGUIDE)
+
+
 ## Basic Features
 
 * Browser-based web application
