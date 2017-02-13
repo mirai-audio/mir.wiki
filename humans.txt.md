@@ -48,4 +48,9 @@
   Tools:
     nvim
     http://www.network-science.de/ascii/
+
+
+# CONTRIBUTORS
+
+  0xADADA                  @0xADADA
 ```
