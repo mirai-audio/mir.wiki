@@ -29,6 +29,7 @@
   * [Functions](#functions)
   * [Arrow Functions](#arrow-functions)
   * [Function Arguments](#function-arguments)
+  * [Function Chains](#function-chains)
   * [Rest Parameters](#rest-parameters)
   * [Destructuring](#destructuring)
 
