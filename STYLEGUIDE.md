@@ -211,6 +211,7 @@ Comment style should be simple and consistent within a single code base.
 * Make liberal use of comments to break CSS code into discrete sections.
 * Use "sentence case" comments and consistent text indentation.
 * Use numeric end-of-line comments to reference documentation for individual declarations.
+* Maintain indent level with the asterix on the first line.
 
 Tip: configure your editor to provide you with shortcuts to output agreed-upon
 comment patterns.
@@ -219,30 +220,30 @@ Example:
 
 ```css
 /**
- * Short description using Doxygen-style comment format
- *
- * The first sentence of the long description starts here and continues on this
- * line for a while finally concluding here at the end of this paragraph.
- *
- * The long description is ideal for more detailed explanations and
- * documentation. It can include example HTML, URLs, or any other information
- * that is deemed necessary or useful.
- *
- * TODO: This is a todo statement that describes an atomic task to be completed
- *   at a later date. It wraps after 80 characters and following lines are
- *   indented by 2 spaces.
- *
- * @tag This is a tag named 'tag'
- *
- * 1. A helpful description of a declaration's purpose.
- * 2. Another declaration or collection of declarations can reference this
- *    comment with an inline comment corresponding to the lists number.
- */
+Short description using Doxygen-style comment format
 
-/* Thematic section comment block
+The first sentence of the long description starts here and continues on this
+line for a while finally concluding here at the end of this paragraph.
+ 
+The long description is ideal for more detailed explanations and
+documentation. It can include example HTML, URLs, or any other information
+that is deemed necessary or useful.
+
+TODO: This is a todo statement that describes an atomic task to be completed
+at a later date. It wraps after 80 characters and following lines are
+indented by 2 spaces.
+
+@tag This is a tag named 'tag'
+
+1. A helpful description of a declaration's purpose.
+2. Another declaration or collection of declarations can reference this
+   comment with an inline comment corresponding to the lists number.
+*/
+
+/* Thematic section comment block 80-char wide.
    ========================================================================== */
 
-/* Basic comment */
+/* Basic one-line comment */
 ```
 
 ### Format
@@ -488,10 +489,20 @@ function(test, foo) {
 + Use `//` for single line comments.
 
 ```javascript
+/**
+Description
+
+More details on separate line. This commend block can wrap at 80 characters.
+
+@method use tags from YUIDoc 
+*/
+```
+
+```javascript
 function foo() {
   var bar = 5;
 
-  // multiplies `bar` by 2.
+  // multiplies `bar` by 2. Single line comment.
   fooBar(bar);
 
   console.log(bar);
