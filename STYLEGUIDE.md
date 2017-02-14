@@ -783,6 +783,37 @@ function fooBar(opt) {
 }
 ```
 
+## Function Chains
+
+Long-chained function calls and Promises should be indented. Add a line-break
+before each subsequent `.` function invocation in the chain. A final comment
+can (optionally) be added to visually close the block. The _fingers crossed_ 
+emoji works quite nicely.
+
+```javascript
+RSVP.resolve()
+  .then(function() {
+    return run('sudo', ['apt-get', 'update']);
+  })
+  .then(function() {
+    return setupChrome();
+  })
+  .then(function() {
+    return run('./node_modules/.bin/testem', ['launchers']);
+  })
+  .then(function() {
+    return run('./node_modules/.bin/testem', ['ci', '--file', 'testem.travis-browsers.js', '--port', '7000']);
+  })
+  .catch(function(error) {
+    console.error(error.stack);
+    process.exit(1);
+  })
+  .finally(function() {
+    process.exit(0);
+  });
+// 🤞 "fingers crossed" emoji
+```
+
 ## Rest Parameters
 
 Since [Babel implements](https://babeljs.io/repl/#?experimental=true&playground=true&evaluate=true&loose=false&spec=false&code=function%20foo\(...args\)%20%7B%0A%20%20%0A%7D) Rest parameters in a non-leaking matter you should use them whenever applicable.
