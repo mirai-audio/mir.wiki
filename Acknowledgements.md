@@ -4,6 +4,7 @@ The tools & technology we use
 
 ### Tools
 
+* [git](https://git-scm.com/)
 * [GitHub](https://github.com)
 * [Neovim](https://github.com/neovim/neovim)
 * [ASCII Generator](http://www.network-science.de/ascii/)
