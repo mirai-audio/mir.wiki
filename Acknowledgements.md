@@ -17,7 +17,7 @@ The tools & technology we use
 * [JavaScript](https://github.com/tc39)
 * [Service Workers](https://w3c.github.io/ServiceWorker/)
 
-### Design
+## Design
 
 * [Source Serif Pro](https://typekit.com/fonts/source-serif)
 * [Jiyu Kobo 游勘亭流 (ゆうかんていりゅう) Yu Kanteiryu](http://www.jiyu-kobo.co.jp/library/ykntu/)
