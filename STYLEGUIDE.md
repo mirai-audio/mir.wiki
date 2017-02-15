@@ -873,4 +873,5 @@ Based on work at:
 * [github.com/necolas/idiomatic-html](https://github.com/necolas/idiomatic-html)
 * [github.com/necolas/idiomatic-css](https://github.com/necolas/idiomatic-css).
 * [Ember.js STYLEGUIDE](https://github.com/emberjs/ember.js/blob/master/STYLEGUIDE.md)
+* [airbnb javascript style guide](https://github.com/airbnb/javascript)
 
