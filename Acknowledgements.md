@@ -11,6 +11,7 @@ The tools & technology we use
 * [SVGOMG](https://jakearchibald.github.io/svgomg/)
 * [jpeg.io](https://www.jpeg.io/)
 * [draw.io](http://draw.io/)
+* [favicon generator](https://realfavicongenerator.net/)
 
 ### HTML5
 
