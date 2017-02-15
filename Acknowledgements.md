@@ -12,8 +12,8 @@ The tools & technology we use
 
 ### HTML5
 
-** [JavaScript](https://github.com/tc39)
-** [Service Workers](https://w3c.github.io/ServiceWorker/)
+* [JavaScript](https://github.com/tc39)
+* [Service Workers](https://w3c.github.io/ServiceWorker/)
 
 ### Design
 
