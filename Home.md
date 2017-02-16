@@ -7,7 +7,7 @@
     .<rp>(</rp><rt>ドット</rt><rp>)</rp>
     audio<rp>(</rp><rt>オーディオ</rt><rp>)</rp>
   </ruby>
-  <rp>(</rp><rt>mirai dot audio</rt><rp>)</rp>
+  <rp>(</rp><rt>mirai.audio</rt><rp>)</rp>
 </ruby>
 
 _mirai.audio: Cross-service music: Play everything, play everywhere_
