@@ -1,8 +1,11 @@
 # 未来.audio
 
 <ruby>
-  未 <rp>(</rp><rt>mi</rt><rp>)</rp>
-  来 <rp>(</rp><rt>rai</rt><rp>)</rp>
+  <ruby>
+    未<rp>(</rp><rt>み</rt><rp>)</rp> 
+    来<rp>(</rp><rt>らい</rt><rp>)</rp>
+  </ruby>
+  <rp>(</rp><rt>mirai</rt><rp>)</rp>
 </ruby>
 
 _mirai.audio: Cross-service music: Play everything, play everywhere_
