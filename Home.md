@@ -7,7 +7,7 @@ One must already exist, but it appears the ones that have have been shuttered.
 ## Table of Contents
 
 * [CODE_OF_CONDUCT](/mirai-audio/mir/wiki/CODE_OF_CONDUCT)
-* [CONTRIBUTING](mir/blob/master/.github/CONTRIBUTING.md)
+* [CONTRIBUTING](/mirai-audio/mir/blob/master/.github/CONTRIBUTING.md)
 * [CSS Naming Conventions](/mirai-audio/mir/wiki/CSS-Naming-Conventions)
 * [humans.txt](/mirai-audio/mir/wiki/humans.txt)
 * [STYLEGUIDE](/mirai-audio/mir/wiki/STYLEGUIDE)
