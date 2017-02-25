@@ -9,7 +9,7 @@ technology and project goals.
 > as is feasibly possible—with respect to project goals.
 
 While developers strive to produce bug-free code on _all_ platforms, if a
-bug exist on a non-supported target<sup>[[2](#non-supported-target)]</sup>,
+bug exist on a non-supported target<sup>[[2](#non-supported-targets)]</sup>,
 developers will attempt to address them on a case-by-case basis as determined
 by the developers and project goals.
 
