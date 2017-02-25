@@ -1,12 +1,26 @@
-Last Updated: 02/25/2017
+_Last Updated: 02/25/2017_
 
-This statement describes the current status of our support process from design to deployment. Expect this statement will adjust over time with changes in technology and business goals.
+This statement describes the current status of the support process from design
+to deployment. Expect this statement will adjust over time with changes in 
+technology and project goals.
 
-We strive to support<sup>1</sup> an ever-widening possible set of target<sup>2</sup> platforms as is feasibly possible with respect to available business value.
+> We strive to support<sup>1</sup> an ever-widening set of target<sup>2</sup> platforms
+> as is feasibly possible—with respect to available business value.
 
-While our developers will strive to produce bug-free code on all platforms, if a bug exist on a non-supported target<sup>3</sup>, developers will attempt to minimize them on a case-by-case basis as determined by developers and business values.
+While the developers will strive to produce bug-free code on all platforms, if a
+bug exist on a non-supported target<sup>3</sup>, developers will attempt to address
+them on a case-by-case basis as determined by the developers and project goals.
 
-We support<sup>1</sup> the latest versions and the previous version of the following browsers on a rolling basis. Each time a new version is released, we begin supporting that version and stop supporting the third most recent version.
+The goal is to support<sup>1</sup> the latest (and 1 previous) version of the following
+browsers on a rolling basis. Each time a new version is released, the project begins supporting
+that version and stops supporting the third most recent version.
+
+# Target<sup>2</sup>: Currently Supported Browsers
+
+* Google Chrome: _latest_ (56), latest-1
+  * macOS
+* Mozilla Firefox: _latest_ (51), latest-1
+  * macOS
 
 # Support<sup>1</sup> : What "Support" means:
 
@@ -21,13 +35,6 @@ We support<sup>1</sup> the latest versions and the previous version of the follo
     * QA MVP state improvements will be remedied on a case-by-case basis.
 
 
-# Target<sup>2</sup>: Our Currently Supported Browsers
-
-* Google Chrome: _latest_ (56), latest-1
-  * macOS
-* Mozilla Firefox: _latest_ (51), latest-1
-  * macOS
-
 # Non-Supported Targets<sup>3</sup>:
 * If the target is not on this list, that does not mean that it does not work.
 * If a certain functionality/design is required to be supported on a non-supported target, it will be done on a case-by-case basis.
@@ -37,7 +44,7 @@ We support<sup>1</sup> the latest versions and the previous version of the follo
 
 # Future Target: (Tentative)
 
-These are targets that we will need to dedicate additional resources in order to support.
+These are targets that request additional resources in order to support.
 
 * Google Chrome: _latest_ (56), latest-1
   * iOS: See above
