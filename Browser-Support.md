@@ -1,12 +1,14 @@
 _Last Updated: 02/25/2017_
 
-This statement describes the current status of the support process from design
-to deployment. Expect this statement will adjust over time with changes in 
-technology and project goals.
+> This statement describes the current status of the support process from design
+> to deployment. Expect this statement will adjust over time with changes in 
+> technology and project goals.
 
-> We strive to support<sup>[[1](#what-support-means)]</sup> an ever-widening set of
-> target<sup>[[2](#target)]</sup> platforms
-> as is feasibly possible—with respect to project goals.
+# Browser Support Statement
+
+We strive to support<sup>[[1](#what-support-means)]</sup> an ever-widening set of
+target<sup>[[2](#target)]</sup> platforms
+as is feasibly possible—with respect to project goals.
 
 While developers strive to produce bug-free code on _all_ platforms, if a
 bug exist on a non-supported target<sup>[[2](#non-supported-targets)]</sup>,
