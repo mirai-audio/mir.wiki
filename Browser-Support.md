@@ -54,34 +54,29 @@ All browsers must have cookies and JavaScript enabled, certain features may requ
 
 # Footnotes
 
-1. <cite id="cite:1">
-   What <em>Support</em> means
-   <ul>
-     <li>Actively design for the target from concept, planning through to release.
-     <li>Actively develop to optimize the experience for the targets.
-     <li>Actively QA the functionality on the target
-     <li>QA Process does not result in a "FAIL", out of 3 possible results:
-     <li>PASS: Feature adequately implements the design spec.
-     <li>MVP: Feature implements a core MVP experience.
-     <li>FAIL: Feature is unusable.
-     <li>QA FAIL states result in bug fixes
-     <li>QA MVP state improvements will be remedied on a case-by-case basis.
-   </ul>
-   </cite>
+## What <em>Support</em> means
 
-2. <cite id="cite:3">
-   Non-Supported Targets
-   <em>If the target is not on this list, that does not mean that it does not work.</em>
-   <ul>
-     <li>If a certain functionality/design is required to be supported on a
-       non-supported target, it will be done on a case-by-case basis
-     <li>No guarantee of exact visual or performance characteristics, but strive to
-       balance the best experience possible for the widest feasible set of targets
-     <li>Strive to fully support all other browsers on a case-by-case basis
-     <li>Strive to deliver a progressively more hi-fidelity experience based on platform
-       abilities
-   </ul>
-   </cite>
+* Actively design for the target from concept, planning through to release
+* Actively develop to optimize the experience for the targets
+* Actively QA the functionality on the target
+* QA Process does not result in a "FAIL", out of 3 possible results
+  * PASS: Feature adequately implements the design spec
+  * MVP: Feature implements a core MVP experience
+  * FAIL: Feature is unusable
+    * QA FAIL states result in bug fixes
+    * QA MVP state improvements will be remedied on a case-by-case basis.
+
+## Non-Supported Targets
+
+_If the target is not on this list, that does not mean that it does not work._
+
+* If a certain functionality/design is required to be supported on a
+  non-supported target, it will be done on a case-by-case basis
+* No guarantee of exact visual or performance characteristics, but strive to
+  balance the best experience possible for the widest feasible set of targets
+* Strive to fully support all other browsers on a case-by-case basis
+* Strive to deliver a progressively more hi-fidelity experience based on platform
+  abilities
 
 
 # References
