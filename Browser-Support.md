@@ -4,45 +4,33 @@ This statement describes the current status of the support process from design
 to deployment. Expect this statement will adjust over time with changes in 
 technology and project goals.
 
-> We strive to support<sup>1</sup> an ever-widening set of target<sup>2</sup> platforms
-> as is feasibly possible—with respect to available business value.
+> We strive to support<sup>[[1](#cite:1)]</sup> an ever-widening set of
+> target<sup>[[2](#target)]</sup> platforms
+> as is feasibly possible—with respect to available project goals.
 
-While the developers will strive to produce bug-free code on all platforms, if a
-bug exist on a non-supported target<sup>3</sup>, developers will attempt to address
-them on a case-by-case basis as determined by the developers and project goals.
+While developers strive to produce bug-free code on _all_ platforms, if a
+bug exist on a non-supported target<sup>[[2](#cite:2)]</sup>, developers will
+attempt to address them on a case-by-case basis as determined by the developers
+and project goals.
 
-The goal is to support<sup>1</sup> the latest (and 1 previous) version of the following
-browsers on a rolling basis. Each time a new version is released, the project begins supporting
-that version and stops supporting the third most recent version.
+The goal is to support<sup>[[1](#cite:1)]</sup> the latest (and previous)
+version of the following browsers on a rolling basis. Each time a new version
+is released, the project begins supporting that version and stops supporting
+the third most recent version.
 
-# Target<sup>2</sup>: Currently Supported Browsers
+
+# Target
+
+Currently Supported Browsers.
 
 * Google Chrome: _latest_ (56), latest-1
   * macOS
 * Mozilla Firefox: _latest_ (51), latest-1
   * macOS
 
-# Support<sup>1</sup> : What "Support" means:
+# Future Target
 
-* We actively design for the target from concept, planning through to release.
-* We actively develop to optimize the experience for the targets.
-* We actively QA the functionality on the target
-* QA Process does not result in a "FAIL", out of 3 possible results:
-  * PASS: Feature adequately implements the design spec.
-  * MVP: Feature implements a core MVP experience.
-  * FAIL: Feature is unusable.
-    * QA FAIL states result in bug fixes
-    * QA MVP state improvements will be remedied on a case-by-case basis.
-
-
-# Non-Supported Targets<sup>3</sup>:
-* If the target is not on this list, that does not mean that it does not work.
-* If a certain functionality/design is required to be supported on a non-supported target, it will be done on a case-by-case basis.
-* We do not guarantee exact visual or performance characteristics, but strive too balance the best experience possible for the widest feasible set of targets.
-* We strive to fully support all other browsers on a case-by-case basis
-* We strive to deliver a progressively more hi-fidelity experience based on platform abilities.
-
-# Future Target: (Tentative)
+These are tentative.
 
 These are targets that request additional resources in order to support.
 
@@ -64,6 +52,38 @@ These are targets that request additional resources in order to support.
 
 All browsers must have cookies and JavaScript enabled, certain features may require `localStorage` and `geolocation` that must be allowed by the user to enable full-featured experiences.
 
-## References
+# Footnotes
+
+1. <cite id="cite:1">
+   What <em>Support</em> means
+   <ul>
+     <li>Actively design for the target from concept, planning through to release.
+     <li>Actively develop to optimize the experience for the targets.
+     <li>Actively QA the functionality on the target
+     <li>QA Process does not result in a "FAIL", out of 3 possible results:
+     <li>PASS: Feature adequately implements the design spec.
+     <li>MVP: Feature implements a core MVP experience.
+     <li>FAIL: Feature is unusable.
+     <li>QA FAIL states result in bug fixes
+     <li>QA MVP state improvements will be remedied on a case-by-case basis.
+   </ul>
+   </cite>
+
+2. <cite id="cite:3">
+   Non-Supported Targets
+   <em>If the target is not on this list, that does not mean that it does not work.</em>
+   <ul>
+     <li>If a certain functionality/design is required to be supported on a
+       non-supported target, it will be done on a case-by-case basis
+     <li>No guarantee of exact visual or performance characteristics, but strive to
+       balance the best experience possible for the widest feasible set of targets
+     <li>Strive to fully support all other browsers on a case-by-case basis
+     <li>Strive to deliver a progressively more hi-fidelity experience based on platform
+       abilities
+   </ul>
+   </cite>
+
+
+# References
 
 * Influenced by [Google statement on browser support](https://support.google.com/a/answer/33864).
