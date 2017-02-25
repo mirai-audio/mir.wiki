@@ -72,7 +72,7 @@ full-featured experiences.
 
 ## Non-Supported Targets
 
-_If the target is not on this list, that does **not* mean that it does not work._
+_If the target is not on this list, that does **not** mean that it does not work._
 Non-supported means that we do not actively test against the platform.
 
 * If a certain functionality/design is required to be supported on a
