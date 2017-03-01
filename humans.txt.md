@@ -25,8 +25,8 @@
     \:\__\        \::/  /       \::/  /        /:/  /     \::/  /   
      \/__/         \/__/         \/__/         \/__/       \/__/    
 
-# FOUNDER / STRATEGY
-
+# BUSINESS FOUNDER / STRATEGY
+  青心工機 Co., Ltd / Seishinkouki Co., Ltd
   友坂未来 (Tomosaka Mirai) @miraiaudio
 
 
