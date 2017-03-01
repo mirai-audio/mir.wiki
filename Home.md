@@ -12,6 +12,8 @@
 
 _mirai.audio: Cross-service music: Play everything, play everywhere_
 
+A product of Seishinkouki Co., Ltd / 青心工機 Co., Ltd
+
 <details>
   <summary>Rationale</summary>
   <p>An audio player app to unite all the disparate music streaming services
