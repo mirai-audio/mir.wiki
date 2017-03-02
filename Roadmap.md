@@ -12,12 +12,30 @@
 * [ ] Twitter email signup / login
 * [ ] User library
   * [ ] Media items (songs)
-  * [ ] Playlsts
-* [ ] YouTube support (Add media, add to playlist)
-* [ ] Soundcloud support (Add media, add to playlist)
-* [ ] Last.fm / AudioScrobbling
+  * [ ] Playlists
+* Audio play back
+* Library
+  * [ ] Song / media: Create, Read, Edit, Delete
+  * [ ] Playlists Create, Read, Edit, Delete
+  * [ ] Add media to library (via URL / upload)
+* [ ] Profile
+  * [ ] Edit & Setting
+  * [ ] View following / followers
+* [ ] View a users profile
+  * [ ] Colored page, Follower/Following count
+  * [ ] Follow/Unfollow user
+  * [ ] View user library / Add song to your library
+  * [ ] View user playlists / Add playlist to your library
+* [ ] Integrations
+  * [ ] YouTube support (Add media, add to playlist)
+  * [ ] Soundcloud support (Add media, add to playlist)
+  * [ ] Last.fm / AudioScrobbling
 
 ## vNext
 
 * [ ] [OpenSearch](http://www.opensearch.org/Community/OpenSearch_search_clients) support
+* [ ] Integrations
+  * [ ] Spotify
+  * [ ] Pandora
+  * [ ] MixCloud?
 
