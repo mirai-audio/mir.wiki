@@ -13,11 +13,17 @@
 * [ ] User library
   * [ ] Media items (songs)
   * [ ] Playlists
+* [ ] Search (Cross all integrations)
 * [ ] Audio play back
+  * [ ] Queue
+  * [ ] History
 * [ ] Library
   * [ ] Song / media: Create, Read, Edit, Delete
   * [ ] Playlists Create, Read, Edit, Delete
-  * [ ] Add media to library (via URL / upload)
+  * [ ] Add media to library
+    * [ ] Add via integration URL
+    * [ ] Add via mp3 URL
+    * [ ] Add via mp3 upload
 * [ ] Profile
   * [ ] Edit & Setting
   * [ ] View following / followers
@@ -26,7 +32,7 @@
   * [ ] Follow/Unfollow user
   * [ ] View user library / Add song to your library
   * [ ] View user playlists / Add playlist to your library
-* [ ] Integrations
+* [ ] Integration
   * [ ] YouTube support (Add media, add to playlist)
   * [ ] Soundcloud support (Add media, add to playlist)
   * [ ] Last.fm / AudioScrobbling
@@ -36,6 +42,11 @@
 * [ ] [OpenSearch](http://www.opensearch.org/Community/OpenSearch_search_clients) support
 * [ ] Integrations
   * [ ] Spotify
+  * [ ] Amazon Music
   * [ ] Pandora
-  * [ ] MixCloud?
+  * [ ] MixCloud
+  * [ ] Tidal
+  * [ ] iTunes
+* [ ] WebTorrent streaming player
+* Embed a playlist on another website
 
