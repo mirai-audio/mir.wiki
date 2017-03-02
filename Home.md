@@ -1,14 +1,4 @@
-# 未来.audio
-
-<ruby>
-  <ruby>
-    未<rp>(</rp><rt>み</rt><rp>)</rp> 
-    来<rp>(</rp><rt>らい</rt><rp>)</rp>
-    .<rp>(</rp><rt>ドット</rt><rp>)</rp>
-    audio<rp>(</rp><rt>オーディオ</rt><rp>)</rp>
-  </ruby>
-  <rp>(</rp><rt>mirai dot audio</rt><rp>)</rp>
-</ruby>
+# <ruby><ruby>未<rp>(</rp><rt>み</rt><rp>)</rp> 来<rp>(</rp><rt>らい</rt><rp>)</rp>.<rp>(</rp><rt>ドット</rt><rp>)</rp>audio<rp>(</rp><rt>オーディオ</rt><rp>)</rp></ruby><rp>(</rp><rt>mirai dot audio</rt><rp>)</rp></ruby>
 
 _mirai.audio: Cross-service music: Play everything, play everywhere_
 
