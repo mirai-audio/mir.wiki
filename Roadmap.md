@@ -13,8 +13,8 @@
 * [ ] User library
   * [ ] Media items (songs)
   * [ ] Playlists
-* Audio play back
-* Library
+* [ ] Audio play back
+* [ ] Library
   * [ ] Song / media: Create, Read, Edit, Delete
   * [ ] Playlists Create, Read, Edit, Delete
   * [ ] Add media to library (via URL / upload)
