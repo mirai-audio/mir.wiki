@@ -26,6 +26,7 @@ The tools & technology we use
 * Source hosted by [GitHub](https://github.com/)
 * Email hosted by [Yandex](https://mail.yandex.com/)
 * CDN by [Cloudflare](https://www.cloudflare.com/)
+* Continuous integration by [CircleCI](https://circleci.com/dashboard)
 
 ## Dependencies
 
