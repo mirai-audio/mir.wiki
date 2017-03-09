@@ -48,5 +48,5 @@
   * [ ] Tidal
   * [ ] iTunes
 * [ ] WebTorrent streaming player
-* Embed a playlist on another website
+* [ ] Embed a playlist on another website
 
