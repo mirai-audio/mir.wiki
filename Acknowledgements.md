@@ -5,7 +5,6 @@ The tools & technology we use
 ### Software
 
 * [git](https://git-scm.com/)
-* [GitHub](https://github.com)
 * [Neovim](https://github.com/neovim/neovim)
 * [ASCII Generator](http://www.network-science.de/ascii/)
 * [SVGOMG](https://jakearchibald.github.io/svgomg/)
@@ -20,8 +19,7 @@ The tools & technology we use
 
 ## Design
 
-* [Source Serif Pro](https://typekit.com/fonts/source-serif)
-* [Jiyu Kobo 游勘亭流 (ゆうかんていりゅう) Yu Kanteiryu](http://www.jiyu-kobo.co.jp/library/ykntu/)
+* Logo typeface by [Jiyu Kobo 游勘亭流 (ゆうかんていりゅう) Yu Kanteiryu](http://www.jiyu-kobo.co.jp/library/ykntu/)
 
 ## Services
 
