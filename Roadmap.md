@@ -8,8 +8,8 @@
 * [x] Styleguide
 * [x] Typography page
 * [x] ESLinting w/ javascript coding conventions enforced
-* [ ] Email signup / login
-* [ ] Twitter email signup / login
+* [x] Email signup / login
+* [x] Twitter email signup / login
 * [ ] User library
   * [ ] Media items (songs)
   * [ ] Playlists
@@ -42,11 +42,17 @@
 * [ ] [OpenSearch](http://www.opensearch.org/Community/OpenSearch_search_clients) support
 * [ ] Integrations
   * [ ] Spotify
+  * [ ] Google Play Music
   * [ ] Amazon Music
   * [ ] Pandora
   * [ ] MixCloud
   * [ ] Tidal
   * [ ] iTunes
+  * [ ] Bandcamp
+  * [ ] Rhapsody
+  * [ ] Deezer
+  * [ ] Official.fm
+  * [ ] HypeMachine
 * [ ] WebTorrent streaming player
 * [ ] Embed a playlist on another website
 
