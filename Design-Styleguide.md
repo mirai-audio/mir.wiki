@@ -13,3 +13,20 @@
 
 > Perfection is achieved, not when there is nothing more to add, but when there is nothing left to take away.
 —Antoine de Saint-Exupery
+
+Strive to balance design between delivering **value**, **meaning*, and **engagement** in all things.
+
+## Value
+
+* People choose products based on what they’re trying to achieve. This is the only thing they care about; their Job to be Done.
+* For an experience to create value and satisfy expectation, it must enable people to achieve their objective and be a delightful experience.
+* Value is the core aspect of great UX.
+Value is largely subjective. It consists of cultural, personal, consumption and product dimensions. Each of these dimensions impacts decision-making.
+
+## Meaning
+
+Beyond value, great UX experiences should just “fit”. They should have significance in the lives of the users, and in order to have a lasting impact, the experience must create meaning. Once meaning is created, users will recall detail and tell their friends, family and colleagues about these experiences.
+
+## Engagement
+
+The key differentiator between one product and the next is to be a delightful, unexpected and engaging experience.. Go above and beyond expectations. Create fun experiences. Users are intrinsically motivated to continue to use tools that 1) get the job done and 2) are delightful to use.
