@@ -14,7 +14,7 @@
 > Perfection is achieved, not when there is nothing more to add, but when there is nothing left to take away.
 —Antoine de Saint-Exupery
 
-Strive to balance design between delivering **value**, **meaning*, and **engagement** in all things.
+Strive to balance design between delivering **value**, **meaning**, and **engagement** in all things.
 
 ## Value
 
