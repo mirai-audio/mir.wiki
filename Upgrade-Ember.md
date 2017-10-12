@@ -11,6 +11,18 @@ Remove temp directories, and re-install dependencies:
 rm -rf node_modules dist tmp && 
   yarn
 ```
+## Using ember-cli-update
+
+This will update your app or addon to the latest Ember CLI version. It does this by grabbing your current installed Ember CLI version and looking up the latest version, then applying a diff of the changes needed to your project. Your project files will only get modified if they were changed in the by Ember CLI between versions, and it will only change the section necessary, not the entire file.
+
+```bash
+ember update
+```
+
+This is different from the `ember init` command. That command tries to reset your project back to a brand new project. It removes all your changes and additions.
+
+
+## Official Way
 
 Runs the new project blueprint on your projects directory. Please follow the prompts, and review all changes (tip: you can see a diff by pressing d).
 ```bash
