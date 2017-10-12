@@ -1,4 +1,4 @@
-Steps to upgrade Ember. First read the [Ember-CLI release docs](https://github.com/ember-cli/ember-cli/releases)
+Steps to upgrade Ember, Ember-CLI, and all addons. First read the [Ember-CLI release docs](https://github.com/ember-cli/ember-cli/releases)
 
 Install the latest version of Ember CLI
 ```bash
