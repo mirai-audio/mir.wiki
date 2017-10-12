@@ -10,7 +10,7 @@ Remove temp directories, and re-install dependencies:
 ```bash
 rm -rf node_modules dist tmp && 
   yarn
-``
+```
 
 Runs the new project blueprint on your projects directory. Please follow the prompts, and review all changes (tip: you can see a diff by pressing d).
 ```bash
