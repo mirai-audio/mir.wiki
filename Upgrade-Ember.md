@@ -33,4 +33,6 @@ ember init
 
 However, most of the time you will actually want to merge your old file with the new CLI file.
 
+## Deprecations
 
+Use the [deprecation-workflow](https://github.com/mixonic/ember-cli-deprecation-workflow) to resolve any deprecations.
