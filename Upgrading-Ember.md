@@ -39,7 +39,9 @@ Run `yarn outdated` to view a list of packages outdated in the current project.
 
 To update these packages, run `yarn upgrade-interactive`.
 
-This command will display the outdated packages before performing any upgrade, allowing the user to select which packages to upgrade. Yarn will respect the version ranges in package.json when determining the version to upgrade to.
+This command will display the outdated packages before performing any upgrade, allowing the user to select which packages to upgrade. Yarn will respect the semver version ranges in package.json when determining the version to upgrade to. So if `^1.9.1` is specified, and `2.0.0` is release, it wont appear.
+
+Use `yarn upgrade-interactve --latest` to upgrade to the latest release.
 
 ## Deprecations
 
