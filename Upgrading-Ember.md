@@ -1,6 +1,6 @@
 Steps to upgrade Ember, Ember-CLI, and all addons. First read the [Ember-CLI release docs](https://github.com/ember-cli/ember-cli/releases)
 
-# Upgrade Ember CLI
+## Upgrade Ember CLI
 
 Install the latest version of Ember CLI
 ```bash
@@ -27,20 +27,20 @@ This is different from the `ember init` command. That command tries to reset you
 
 <details>
 <summary>ember-cli "official way"</summary>
-<pre>ember init</pre> runs the new project blueprint on your projects directory. Please follow the prompts, and review all changes (tip: you can see a diff by pressing d). <pre>ember-cli</pre> will now run you through all of the files that it thinks need to be changed and ask you a binary question: do you want to overwrite this file or skip it and not do anything to it at all?
+<code>ember init</code> runs the new project blueprint on your projects directory. Please follow the prompts, and review all changes (tip: you can see a diff by pressing d). <code>ember-cli</code> will now run you through all of the files that it thinks need to be changed and ask you a binary question: do you want to overwrite this file or skip it and not do anything to it at all?
 
 However, most of the time you will actually want to merge your old file with the new CLI file.
 </details>
 
 
-## Deprecations
-
-Use the [deprecation-workflow](https://github.com/mixonic/ember-cli-deprecation-workflow) to resolve any deprecations.
-
-# Upgrade Addons
+## Upgrade Addons
 
 Run `yarn outdated` to view a list of packages outdated in the current project. 
 
 To update these packages, run `yarn upgrade-interactive`.
 
 This command will display the outdated packages before performing any upgrade, allowing the user to select which packages to upgrade. Yarn will respect the version ranges in package.json when determining the version to upgrade to.
+
+## Deprecations
+
+Use the [deprecation-workflow](https://github.com/mixonic/ember-cli-deprecation-workflow) to resolve any deprecations.
