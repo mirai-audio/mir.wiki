@@ -1,5 +1,7 @@
 Steps to upgrade Ember, Ember-CLI, and all addons. First read the [Ember-CLI release docs](https://github.com/ember-cli/ember-cli/releases)
 
+# Upgrade Ember CLI
+
 Install the latest version of Ember CLI
 ```bash
 yarn global upgrade ember-cli  # upgrade the global CLI
@@ -11,9 +13,10 @@ Remove temp directories, and re-install dependencies:
 rm -rf node_modules dist tmp && 
   yarn
 ```
+
 ## Using ember-cli-update
 
-This will update your app or addon to the latest Ember CLI version. It does this by grabbing your current installed Ember CLI version and looking up the latest version, then applying a diff of the changes needed to your project. Your project files will only get modified if they were changed in the by Ember CLI between versions, and it will only change the section necessary, not the entire file.
+This updates the app to the latest Ember CLI version. It works by grabbing the current Ember CLI version and fetching the latest (or specified) version, then applying a diff of the changes from the latest verion to the current project. The current project will be modified only if there are changes between the current project and the latest (or specified) version. It will only change the section necessary, not the entire file.
 
 ```bash
 ember update
@@ -36,3 +39,11 @@ However, most of the time you will actually want to merge your old file with the
 ## Deprecations
 
 Use the [deprecation-workflow](https://github.com/mixonic/ember-cli-deprecation-workflow) to resolve any deprecations.
+
+# Upgrade Addons
+
+Run `yarn outdated` to view a list of packages outdated in the current project. 
+
+To update these packages, run `yarn upgrade-interactive`.
+
+This command will display the outdated packages before performing any upgrade, allowing the user to select which packages to upgrade. Yarn will respect the version ranges in package.json when determining the version to upgrade to.
