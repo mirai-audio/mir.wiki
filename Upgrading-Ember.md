@@ -25,12 +25,13 @@ ember update
 This is different from the `ember init` command. That command tries to reset your project back to a brand new project. It removes all your changes and additions.
 
 
-## Official Way
-
-Runs the new project blueprint on your projects directory. Please follow the prompts, and review all changes (tip: you can see a diff by pressing d).
+<details>
+<summary>ember-cli "official way"</summary>
+`ember init` runs the new project blueprint on your projects directory. Please follow the prompts, and review all changes (tip: you can see a diff by pressing d).
 ```bash
 ember init
 ```
+</details>
 
 `ember-cli` will now run you through all of the files that it thinks need to be changed and ask you a binary question: do you want to overwrite this file or skip it and not do anything to it at all?
 
