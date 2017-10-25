@@ -1,5 +1,5 @@
-| NAME                     | PURPOSE                     | NOTES                                           |
-|-------------------------:|-----------------------------|-------------------------------------------------|
+| NAME                    | PURPOSE                      | NOTES                                           |
+|-------------------------|------------------------------|-------------------------------------------------|
 | coveralls               | tests                        | code coverage reporter for coveralls.io |
 | ember-cli-code-coverage | tests                        | code coverage generator using Istanbul |
 | ember-cli-content-security-policy | security | library to simplify CSP configuration |
