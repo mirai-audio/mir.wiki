@@ -1,6 +1,5 @@
 | NAME                     | PURPOSE                     | NOTES                                           |
 |-------------------------:|-----------------------------|-------------------------------------------------|
-
 | ember-cli-template-lint | tests, code quality          | linting for templates |
 | coveralls               | tests                        | code coverage reporter for coveralls.io |
 | ember-cli-code-coverage | tests                        | code coverage generator using Istanbul |
