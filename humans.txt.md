@@ -52,5 +52,7 @@
 
 # CONTRIBUTORS
 
-  0xADADA                  @0xADADA
+  https://github.com/mirai-audio/mir/graphs/contributors
 ```
+
+[CONTRIBUTORS](https://github.com/mirai-audio/mir/graphs/contributors)
