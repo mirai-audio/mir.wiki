@@ -15,13 +15,15 @@
 | ember-fetch             | library                      | AJAX replacement, network requests |
 | ember-i18n              | i18n                         | internationalization framework |
 | ember-i18n-cp-validations | i18n, library              | internationalized UI validations library | 
+| ember-native-dom-helpers | tests                       | test helpers for navigating the DOM without jQuery |
 | ember-page-title        | infrastructure               | helpers for adding page titles |
 | ember-route-action-helper | library                    | helpers for writing route actions |
 | ember-simple-auth       | library                      | OAuth authentication library | 
 | ember-svg-jar           | library                      | SVG rendering framework | 
-| ember-test-component    | tests                        | Helper for mocking dependency injected components |
+| ember-test-component    | tests                        | test helper for mocking dependency injected components |
 | eslint                  | code quality                 | linting for javascript |
 | eslint-plugin-ember     | code quality                 | linting rules specific to ember |
+| qunit-dom               | tests                        | DOM assertion helpers for qunit |
 | stylelint               | code quality                 | linting for CSS | 
 | stylelint-config-standard | code quality               | linting rules for CSS |
 | system-font-i18n-css    | CSS                          | OS default fonts |
