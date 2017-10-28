@@ -1,4 +1,4 @@
-_Last Updated: 02/25/2017_
+_Last Updated: 10/28/2017_
 
 > This statement describes the current status of the support process from design
 > to deployment. Expect this statement will adjust over time with changes in 
@@ -6,29 +6,34 @@ _Last Updated: 02/25/2017_
 
 # Browser Support Statement
 
-We strive to support<sup>[[1](#what-support-means)]</sup> an ever-widening set of
-target<sup>[[2](#target)]</sup> platforms
-as is feasibly possible—with respect to project goals.
+We strive to support<sup>[[1](#what-support-means)]</sup> an ever-widening set of target<sup>[[2](#target)]</sup> platforms as is feasibly possible—with respect to project goals.
 
-While developers strive to produce bug-free code on _all_ platforms, if a
-bug exist on a non-supported target<sup>[[2](#non-supported-targets)]</sup>,
-developers will attempt to address them on a case-by-case basis as determined
+While developers strive to produce bug-free code on _all_ platforms, if a bug exist on a non-supported target<sup>[[2](#non-supported-targets)]</sup>, developers will attempt to address them on a case-by-case basis as determined
 by the developers and project goals.
 
-The goal is to support<sup>[[1](#what-support-means)]</sup> the latest (and previous)
-version of the following browsers on a rolling basis. Each time a new version
-is released, the project begins supporting that version and stops supporting
-the third most recent version.
+The goal is to support<sup>[[1](#what-support-means)]</sup> the latest (and previous) version of the following browsers on a rolling basis. Each time a new version is released, the project begins supporting that version and stops supporting the third most recent version.
+
+**TL;DR**
+
+* Support means "We've tested browsers x, y and z against our criteria and it passed the tests."
+* Support does not mean "We expect it work work in x, y and z."
 
 
 # Target
 
 Currently supported browsers.
 
-* Google Chrome: _latest_ (56), latest-1
-  * macOS
-* Mozilla Firefox: _latest_ (51), latest-1
-  * macOS
+# Target<small><sup>2</sup></small>: Currently Supported Browsers
+
+| VERSION   | IE | Edge | Firefox | Chrome | Safari |   Safari iOS  | Chrome Android |  Android Browser |
+|-----------|:--:|:----:|:-------:|:------:|:------:|:-------------:|:--------------:|:-----------------:|
+| latest    | ⌛️ |  ⌛️ |   ✅    |   ✅   |   ⌛️   |       ⌛️      |       ⌛️       |        ⌛️        |
+| latest -1 | ⌛️ |  ⌛️ |   ⌛️    |   ⌛️   |   ⌛️   |       ⌛️      |       ⌛️       |        ⌛️        |
+| legacy    | 🚫 |  🚫 |   🚫    |   🚫   |   🚫   |       🚫      |       🚫       |        🚫        |
+
+* ✅: Supported Target
+* ⌛️: Future Target
+* 🚫: Not Supported
 
 # Future Target
 
@@ -36,21 +41,19 @@ These are tentative.
 
 These are targets that require additional resources in order to support.
 
-* Google Chrome: _latest_ (56), latest-1
-  * iOS: See above
-  * Android: See above
-  * Windows: See above
-  * Linux: See above
-* Firefox - _latest_ (51), latest-1
-  * iOS: See above
-  * Android: See above
-  * Windows: See above
-  * Linux: See above
-* Safari - 10, 9
-  * macOS: See above
-  * iOS: See above
-* Microsoft Edge - latest (38), latest-1
-  * Windows 10
+# Future Target: (Tentative)
+
+These are targets that we will need to dedicate additional resources in order to support.
+
+| VERSION   | IE | Edge | Firefox | Chrome | Safari |   Safari iOS  | Chrome Android | Android Browser |
+|-----------|:--:|:----:|:-------:|:------:|:------:|:--------------:|:-------------:|:---------------:|
+| latest    | ✅ |  ✅ |   ✅    |   ✅   |   ✅   |       ✅       |       ✅     |        ✅       |
+| latest-1  | ✅ |  ✅ |   ✅    |   ✅   |   ✅   |       ✅       |       ✅     |        ✅       |
+| legacy    | 🚫 |  🚫 |   🚫    |   🚫   |   🚫   |       🚫       |       🚫     |        🚫       |
+
+* ✅: Supported Target
+* ⌛️: Future Target
+* 🚫: Not Supported
 
 All browsers must have cookies and JavaScript enabled, certain features may require
 `localStorage` and `geolocation` that must be allowed by the user to enable
