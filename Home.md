@@ -37,3 +37,4 @@ that have have been shuttered.</p>
 ## Others
 
 * [Koel](https://koel.phanan.net/)
+* [Tomahawk](https://github.com/tomahawk-player/tomahawk)
