@@ -19,7 +19,7 @@ A product of Seishinkouki Co., Ltd / <ruby>
 into a cohesive web application. It will be able to play web-hosted mp3s, YouTube,
 Soundcloud, Spotify, Last.fm, etc. It will let you create playlists with songs from
 any service simultaneously, so you can get all the songs you want in one place. You
-can follow other users' playlists too.One must already exist, but it appears the ones
+can follow other users' playlists too. One must already exist, but it appears the ones
 that have have been shuttered.</p>
 </details>
 
@@ -33,3 +33,7 @@ that have have been shuttered.</p>
 
 
 ## [Roadmap](/mirai-audio/mir/wiki/Roadmap)
+
+## Others
+
+* [Koel](https://koel.phanan.net/)
