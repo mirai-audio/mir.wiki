@@ -36,5 +36,5 @@ that have have been shuttered.</p>
 
 ## Others
 
-* [Koel](https://koel.phanan.net/)
-* [Tomahawk](https://github.com/tomahawk-player/tomahawk)
+* [Koel](https://koel.phanan.net/) a self-hosted music player
+* [Tomahawk](https://github.com/tomahawk-player/tomahawk) an [abandoned](https://github.com/tomahawk-player/tomahawk/issues/630) cross-service player
