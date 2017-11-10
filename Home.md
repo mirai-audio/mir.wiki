@@ -38,3 +38,4 @@ that have have been shuttered.</p>
 
 * [Koel](https://koel.phanan.net/) a self-hosted music player
 * [Tomahawk](https://github.com/tomahawk-player/tomahawk) an [abandoned](https://github.com/tomahawk-player/tomahawk/issues/630) cross-service player
+* ["Hatchet aims to take an axe to world of siloed streaming music services "](https://www.theguardian.com/technology/2014/mar/24/hatchet-tomahawk-streaming-music-spotify)
