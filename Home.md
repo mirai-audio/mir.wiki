@@ -36,6 +36,7 @@ that have have been shuttered.</p>
 
 ## Others
 
+* [Liyo](https://www.liyo.io/) Play songs from Spotify, Youtube, (iOS)
 * [Koel](https://koel.phanan.net/) a self-hosted music player
 * [Tomahawk](https://github.com/tomahawk-player/tomahawk) an [abandoned](https://github.com/tomahawk-player/tomahawk/issues/630) cross-service player
 * ["Hatchet aims to take an axe to world of siloed streaming music services "](https://www.theguardian.com/technology/2014/mar/24/hatchet-tomahawk-streaming-music-spotify)
