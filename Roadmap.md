@@ -10,7 +10,7 @@
 * [x] ESLinting w/ javascript coding conventions enforced
 * [x] Email signup / login
 * [x] Twitter email signup / login
-* Add media to library
+* [ ] Add media to library
   * [ ] Add via URL
   * [ ] Add via mp3 URL
   * [ ] Add via mp3 upload
