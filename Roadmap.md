@@ -10,20 +10,18 @@
 * [x] ESLinting w/ javascript coding conventions enforced
 * [x] Email signup / login
 * [x] Twitter email signup / login
+* Add media to library
+  * [ ] Add via URL
+  * [ ] Add via mp3 URL
+  * [ ] Add via mp3 upload
+  * [ ] Edit media in library
+  * [ ] Delete media from library
 * [ ] User library
-  * [ ] Media items (songs)
-  * [ ] Playlists
+  * [ ] Playlists Create, Read, Edit, Delete
 * [ ] Search (Cross all integrations)
 * [ ] Audio play back
   * [ ] Queue
   * [ ] History
-* [ ] Library
-  * [ ] Song / media: Create, Read, Edit, Delete
-  * [ ] Playlists Create, Read, Edit, Delete
-  * [ ] Add media to library
-    * [ ] Add via integration URL
-    * [ ] Add via mp3 URL
-    * [ ] Add via mp3 upload
 * [ ] Profile
   * [ ] Edit & Setting
   * [ ] View following / followers
