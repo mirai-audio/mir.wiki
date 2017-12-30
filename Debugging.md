@@ -4,6 +4,7 @@ Run `yarn start-debug` to run Ember server in Fastboot mode with node debugging 
 
 Once you see the output Debugger listening on` ws://127.0.0.1:<port>/<guid>`, open Chrome and visit `chrome://inspect`. Once it loads you should see an Ember target with a link "inspect" underneath. Click inspect and it should pop up a Chrome inspector window and you can click the ▶︎ icon to let FastBoot continue loading.
 
+*Note* Use Node v8.4 or greater.
 [Read more about Ember debugging](https://github.com/ember-fastboot/ember-cli-fastboot#developer-tools).
 
 # Cordova
