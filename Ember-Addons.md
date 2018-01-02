@@ -1,3 +1,5 @@
+Useful Ember addons and what they're for.
+
 | NAME                    | PURPOSE                      | NOTES                                           |
 |-------------------------|------------------------------|-------------------------------------------------|
 | coveralls               | tests                        | code coverage reporter for coveralls.io |
