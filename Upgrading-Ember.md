@@ -5,7 +5,8 @@ Steps to upgrade Ember, Ember-CLI, and all addons. First read the [Ember-CLI rel
 Install the latest version of Ember CLI
 ```bash
 yarn global upgrade ember-cli  # upgrade the global CLI
-rm -rf node_modules dist tmp   # Remove temp directories, and re-install dependencies:
+rm -rf dist tmp                # Remove temp directories, and re-install dependencies:
+ember update                   # ember-cli-update handles upgrading
 ```
 
 ## Using ember-cli-update
