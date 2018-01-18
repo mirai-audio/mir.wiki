@@ -21,7 +21,7 @@ Useful Ember addons and what they're for.
 | ember-page-title        | infrastructure               | helpers for adding page titles |
 | ember-route-action-helper | library                    | helpers for writing route actions |
 | ember-simple-auth       | library                      | OAuth authentication library | 
-| ember-svg-jar           | library                      | SVG rendering framework | 
+| [ember-svg-jar](https://github.com/ivanvotti/ember-svg-jar/)           | library                      | SVG rendering framework | 
 | ember-test-component    | tests                        | test helper for mocking dependency injected components |
 | eslint                  | code quality                 | linting for javascript |
 | eslint-plugin-ember     | code quality                 | linting rules specific to ember |
