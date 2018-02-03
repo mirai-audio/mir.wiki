@@ -17,7 +17,6 @@ Useful Ember addons and what they're for.
 | ember-fetch             | library                      | AJAX replacement, network requests |
 | ember-i18n              | i18n                         | internationalization framework |
 | ember-i18n-cp-validations | i18n, library              | internationalized UI validations library | 
-| ember-native-dom-helpers | tests                       | test helpers for navigating the DOM without jQuery |
 | ember-page-title        | infrastructure               | helpers for adding page titles |
 | ember-route-action-helper | library                    | helpers for writing route actions |
 | ember-simple-auth       | library                      | OAuth authentication library | 
