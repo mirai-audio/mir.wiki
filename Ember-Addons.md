@@ -13,7 +13,7 @@ Useful Ember addons and what they're for.
 | ember-cli-sass          | infrastructure               | Write SASS instead of raw CSS | 
 | ember-cli-template-lint | tests, quality               | linting for templates |
 | ember-cli-update        | CLI, infrastructure          | CLI tool to help versioning app | 
-| ember-cp-validations    | library                      | UI validations library |
+| ember-concurrency       | dependency                   | Required by ember-youtube | 
 | ember-fetch             | library                      | AJAX replacement, network requests |
 | ember-i18n              | i18n                         | internationalization framework |
 | ember-i18n-cp-validations | i18n, library              | internationalized UI validations library | 
