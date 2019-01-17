@@ -1,5 +1,18 @@
 Steps to upgrade Ember, Ember-CLI, and all addons. First read the [Ember-CLI release docs](https://github.com/ember-cli/ember-cli/releases)
 
+## Upgrade Addons
+
+Ember addons are typically incrementally improved to guarentee backwards compatability. With this in mind, it's best to upgrade addons first, before upgrading Ember and its core dependencies. The addon-first approach to upgrading is seriously a game changer. Upgrad each 3rd-party addon in the app, one at a time, making sure the tests are passing after each. 
+
+Run `yarn outdated` to view a list of packages outdated in the current project. 
+
+To update these packages, run `yarn upgrade-interactive`.
+
+This command will display the outdated packages before performing any upgrade, allowing the user to select which packages to upgrade. Yarn will respect the semver version ranges in package.json when determining the version to upgrade to. So if `^1.9.1` is specified, and `2.0.0` is release, it wont appear.
+
+Use `yarn upgrade-interactve --latest` to upgrade to the latest release.
+
+
 ## Upgrade Ember CLI
 
 Install the latest version of Ember CLI
@@ -27,16 +40,6 @@ This is different from the `ember init` command. That command tries to reset you
 However, most of the time you will actually want to merge your old file with the new CLI file.
 </details>
 
-
-## Upgrade Addons
-
-Run `yarn outdated` to view a list of packages outdated in the current project. 
-
-To update these packages, run `yarn upgrade-interactive`.
-
-This command will display the outdated packages before performing any upgrade, allowing the user to select which packages to upgrade. Yarn will respect the semver version ranges in package.json when determining the version to upgrade to. So if `^1.9.1` is specified, and `2.0.0` is release, it wont appear.
-
-Use `yarn upgrade-interactve --latest` to upgrade to the latest release.
 
 ## Deprecations
 
