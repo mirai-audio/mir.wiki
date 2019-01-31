@@ -2,7 +2,7 @@ Steps to upgrade Ember, Ember-CLI, and all addons. First read the [Ember-CLI rel
 
 ## Upgrade Addons
 
-Ember addons are typically incrementally improved to guarentee backwards compatability. With this in mind, it's best to upgrade addons first, before upgrading Ember and its core dependencies. The addon-first approach to upgrading is seriously a game changer. Upgrad each 3rd-party addon in the app, one at a time, making sure the tests are passing after each. 
+Ember addons are typically incrementally improved to guarantee backwards compatibility. With this in mind, it's best to upgrade addons first, before upgrading Ember and its core dependencies. The addon-first approach to upgrading is seriously a game changer. Upgrade each 3rd-party addon in the app, one at a time, making sure the tests are passing after each. 
 
 Run `yarn outdated` to view a list of packages outdated in the current project. 
 
