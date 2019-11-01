@@ -1,4 +1,4 @@
-_Last Updated: 10/28/2017_
+_Last Updated: 11/01/2019_
 
 > This statement describes the current status of the support process from design
 > to deployment. Expect this statement will adjust over time with changes in 
@@ -25,11 +25,11 @@ Currently supported browsers.
 
 # Target<small><sup>2</sup></small>: Currently Supported Browsers
 
-| VERSION   | IE | Edge | Firefox | Chrome | Safari |   Safari iOS  | Chrome Android |  Android Browser |
-|-----------|:--:|:----:|:-------:|:------:|:------:|:-------------:|:--------------:|:-----------------:|
-| latest    | ⌛️ |  ⌛️ |   ✅    |   ✅   |   ⌛️   |       ⌛️      |       ⌛️       |        ⌛️        |
-| latest -1 | ⌛️ |  ⌛️ |   ⌛️    |   ⌛️   |   ⌛️   |       ⌛️      |       ⌛️       |        ⌛️        |
-| legacy    | 🚫 |  🚫 |   🚫    |   🚫   |   🚫   |       🚫      |       🚫       |        🚫        |
+| VERSION   | IE11 | Edge | Firefox | Chrome | Safari |   Safari iOS  | Chrome iOS | Chrome Android |  Android Browser |
+|-----------|:--:|:----:|:-------:|:------:|:------:|:-------------:|:------:|:--------------:|:-----------------:|
+| latest    | ⌛️ |  ⌛️ |   ✅    |   ✅   |   ⌛️   |       ⌛️      |⌛️|       ⌛️       |        ⌛️        |
+| latest -1 | ⌛️ |  ⌛️ |   ⌛️    |   ⌛️   |   ⌛️   |       ⌛️      |⌛️|       ⌛️       |        ⌛️        |
+| legacy    | 🚫 |  🚫 |   🚫    |   🚫   |   🚫   |       🚫      |⌛️|       🚫       |        🚫        |
 
 * ✅: Supported Target
 * ⌛️: Future Target
