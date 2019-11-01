@@ -25,11 +25,11 @@ Currently supported browsers.
 
 # Target<small><sup>2</sup></small>: Currently Supported Browsers
 
-| VERSION   | IE11 | Edge | Firefox | Chrome | Safari |   Safari iOS  | Chrome iOS | Chrome Android |  Android Browser |
-|-----------|:--:|:----:|:-------:|:------:|:------:|:-------------:|:------:|:--------------:|:-----------------:|
-| latest    | ⌛️ |  ⌛️ |   ✅    |   ✅   |   ⌛️   |       ⌛️      |⌛️|       ⌛️       |        ⌛️        |
-| latest -1 | ⌛️ |  ⌛️ |   ⌛️    |   ⌛️   |   ⌛️   |       ⌛️      |⌛️|       ⌛️       |        ⌛️        |
-| legacy    | 🚫 |  🚫 |   🚫    |   🚫   |   🚫   |       🚫      |⌛️|       🚫       |        🚫        |
+| VERSION   | IE11 | Edge | Firefox | Firefox Android | Chrome | Chrome iOS | Chrome Android | Safari |   Safari iOS  |
+|-----------|:----:|:----:|:-------:|:---------------:|:------:|:----------:|:--------------:|:------:|:-------------:|
+| latest    | 🚫   | ✅   | ✅      | 🚫              | ✅     | ⌛️         | ✅             | ✅     | ✅            |
+| latest -1 | 🚫   | ⌛️   | ✅      | 🚫              | ✅     | ⌛️         | ⌛️             | ⌛️     | ⌛️            |
+| legacy    | 🚫   | 🚫   | 🚫      | 🚫              | 🚫     | 🚫         | 🚫             | 🚫     | 🚫            |
 
 * ✅: Supported Target
 * ⌛️: Future Target
